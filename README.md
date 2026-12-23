@@ -55,5 +55,6 @@ Through this assignment, I learned how to:
 - Sort, filter, group, and summarize data.
 - Create relationships between tables in Power BI.
 
-Conclusion
+Conclusion:
+
 This assignment gave me practical experience in data transformation and data modeling using Power BI. 
